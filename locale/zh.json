@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "会话接力",
+    "description": "适配 xingchiap 的 OpenAI Responses 百轮限制。历史达到 90 条模型回复时通过 DSH 分段压缩，每批最多 80 条，尽量保留近期 20 条原文及完整原始日志；摘要会产生额外模型请求。另按每 90 次请求更换上游标识并持久化计数。使用 /relay 查看请求计数和历史条数，/relay rotate 只轮换标识。需要 DSH 压缩后端，默认仅管理 xingchiap。"
+  }
+}

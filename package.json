@@ -1,0 +1,21 @@
+{
+  "name": "@local/dsh-session-relay",
+  "version": "0.1.4",
+  "private": true,
+  "description": "Durably compact assistant history below xingchiap's turn limit and rotate upstream OpenAI Responses identifiers while retaining the DSH conversation and original logs.",
+  "type": "module",
+  "engines": { "node": ">=22.19.0", "dsh": "^0.2.2-rc.5" },
+  "dependencies": { "@deepseek-ai/schemastery": "~3.19.0", "zod": "^4.6.6" },
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "src", "test", "scripts", "cordis.patch.yml", "locale", "icon.svg", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:installed": "powershell -NoProfile -File scripts/test-installed.ps1"
+  },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

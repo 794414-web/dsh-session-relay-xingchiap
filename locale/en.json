@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session relay",
+    "description": "Handle xingchiap's OpenAI Responses history limit with durable DSH compaction at 90 assistant messages, in batches of at most 80, retaining about 20 recent replies and all original log records. Summaries use additional model calls. Also rotate upstream identifiers every 90 requests and persist counters. Use /relay for request and history counts; /relay rotate only changes identifiers. Requires the DSH compaction backend. Manages xingchiap by default."
+  }
+}

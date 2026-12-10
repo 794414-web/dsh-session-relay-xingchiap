@@ -1,0 +1,12 @@
+- insert:
+    - id: local-session-relay
+      name: '@local/dsh-session-relay'
+      config:
+        enabled: true
+        providers:
+          - xingchiap
+        rotateAfter: 90
+        compactHistory: true
+        compactAfter: 90
+        retainAssistants: 20
+        logRotations: true
